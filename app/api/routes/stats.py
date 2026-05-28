@@ -1,9 +1,6 @@
 from fastapi import APIRouter
-
 from app.db.session import AsyncSessionLocal
-
 from app.repositories.stats import StatsRepository
-
 from app.schemas.stats import ChampionStatsResponse
 
 
